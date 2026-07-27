@@ -1,0 +1,17 @@
+# Node Dependencies (This is the most important one!)
+node_modules/
+
+# Environment Variables (For future-proofing)
+.env
+
+# React Build Folders (Generated when you deploy)
+dist/
+build/
+
+# Log Files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Mac System Files (Keeps your repo clean if you or others use a Mac)
+.DS_Store
